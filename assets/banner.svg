@@ -1,0 +1,19 @@
+<svg width="1000" height="200" viewBox="0 0 1000 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="200" fill="#0A0A0F"/>
+  <rect x="0" y="0" width="1000" height="3" fill="#10B981"/>
+  <rect x="0" y="197" width="1000" height="3" fill="#10B981"/>
+
+  <text x="500" y="75" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="700" fill="#10B981">SuiPump Contracts</text>
+  <text x="500" y="105" text-anchor="middle" font-family="monospace" font-size="14" fill="#6B7280">13 Move modules · 9 test files · 75 tests · Zero warnings</text>
+
+  <rect x="250" y="130" width="130" height="32" rx="6" fill="#0A1A10" stroke="#10B981" stroke-width="1"/>
+  <text x="315" y="151" text-anchor="middle" font-family="monospace" font-size="11" fill="#10B981">sui move build</text>
+
+  <rect x="420" y="130" width="160" height="32" rx="6" fill="#0A1A10" stroke="#10B981" stroke-width="1"/>
+  <text x="500" y="151" text-anchor="middle" font-family="monospace" font-size="11" fill="#10B981">sui move test</text>
+
+  <rect x="620" y="130" width="130" height="32" rx="6" fill="#0A1A10" stroke="#10B981" stroke-width="1"/>
+  <text x="685" y="151" text-anchor="middle" font-family="monospace" font-size="11" fill="#10B981">Testnet Deployed</text>
+
+  <text x="500" y="185" text-anchor="middle" font-family="monospace" font-size="9" fill="#3A3A4A">Package 0x1a60...f17 · Token Registry 0x6974...cc6</text>
+</svg>
